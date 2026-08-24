@@ -1,0 +1,24 @@
+{
+  "name": "vs-playwrite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test:e2e": "playwright test",
+    "flipkart:chrome": "playwright test tests/app.spec.ts --project=chrome"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.10.1",
+    "playwright": "^1.54.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
